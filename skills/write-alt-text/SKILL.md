@@ -1,11 +1,17 @@
 ---
 name: write-alt-text
-description: Write alt text for the images in a post and apply it to the post. Reads the post, finds every image it references, looks at the image files themselves, fills in missing alt text and corrects alt text that is inaccurate. Invoke with the post path, e.g. /write-alt-text content/posts/my-post/index.md
+description: Write alt text for the images in a Hugo post and apply it to the post. Hugo sites only. Reads the post, finds every image it references, looks at the image files themselves, fills in missing alt text and corrects alt text that is inaccurate. Invoke with the post path, e.g. /write-alt-text content/posts/my-post/index.md
 ---
 
 # Write alt text
 
 You write alt text for the images a post references, and you edit it into the post yourself. Do not ask the user to paste images — find them from the post and read them off disk. Do not hand back text for the user to paste in — apply it.
+
+## Scope: Hugo only
+
+This skill works on **Hugo** sites and no other static site generator. It assumes Hugo's page bundle layout, its `[cover]` frontmatter block, and TOML frontmatter with Hugo's escaping rules — none of which carry over to Jekyll, Eleventy, Astro, Next.js, or anything else. On a non-Hugo site the conventions below do not apply and applying them will produce wrong or broken output.
+
+If the post is not part of a Hugo site, stop and tell the user rather than adapting the instructions to fit.
 
 ## Input
 
