@@ -7,6 +7,7 @@ Skills, plugins, and other bits I use with coding agents day to day.
 | Skill | What it does |
 | --- | --- |
 | [proofread](skills/proofread/SKILL.md) | Proofreads a blog post before publishing — spelling, grammar, repetition, logic and factual errors, weak arguments, placeholder links. |
+| [usage-coach](skills/usage-coach/SKILL.md) | Weekly audit of your coding-agent sessions against the agent's latest docs. Recommends features to adopt, skills to create and CLAUDE.md / AGENTS.md additions, ranked and backed by examples from your own work. |
 
 ## Using a skill
 
